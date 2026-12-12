@@ -1,0 +1,77 @@
+{"type" : "FeatureCollection", 
+  "features" : [
+    {
+      "type" : "Feature", 
+      "id" : 1,
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          5.02, 59.07
+        ]
+      }, 
+      "properties" : {
+        "name" : "Name1", 
+        "address" : "Address1",
+		"phone" : "Phone1",
+		"mail" : "Mail1",
+		"others": "Other infos1"
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 2, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          4.88, 51.97
+        ]
+      }, 
+      "properties" : {
+		"name" : "Name2", 
+        "address" : "Address2",
+		"phone" : "Phone2",
+		"mail" : "Mail2",
+		"others": "Other infos2"
+      }
+    },
+	    {
+      "type" : "Feature", 
+      "id" : 3, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          6.31, 47.74
+        ]
+      }, 
+      "properties" : {
+		"name" : "Name3", 
+        "address" : "Address3",
+		"phone" : "Phone3",
+		"mail" : "Mail3",
+		"others": "Other infos3"
+      }
+    }
+	,
+	    {
+      "type" : "Feature", 
+      "id" : 4, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          5.45, 48.45
+        ]
+      }, 
+      "properties" : {
+		"name" : "Name4", 
+        "address" : "Address4",
+		"phone" : "Phone4",
+		"mail" : "Mail4",
+		"others": "Other infos4"
+      }
+    }
+  ]
+}

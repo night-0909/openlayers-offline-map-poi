@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Carte</title>
+	<script src="jquery-latest.min.js"></script>
+	<script src="ol.js"></script>
+	<script src="ol-popup.js"></script>  
+	<script>tilesOrigin = "local"; // "local" or "online"</script>
+	<script src="app.js"></script>
+	<link rel="stylesheet" href="ol.css">
+	<link rel="stylesheet" href="ol-popup.css">
+	<link rel="stylesheet" href="app.css">
+	<link rel="stylesheet" href="fontawesome.all.min.css">
+	<link rel="icon" type="image/png" sizes="32x32" href="./favicon.png">
+</head>
+
+<body>
+	<div id="container">
+		<div id="menu">
+			<div id="map"></div>
+		
+			<div id="notes">
+				<div>
+					<a href="./index.html">Reload page</a>
+				</div>
+				<div>Text : text.<br>
+				</div>
+			</div>
+		</div>
+		
+		<div id="content">
+			<div>
+				<h1>Directory</h1>
+			</div>
+			<div>Sample data file : <a href="./infos_sample.json">infos_sample.json</a>.</div>
+			<div>Import datas : <input type="file" id="importButton" class="" value="Import"></div>
+			
+			<div id="errors_block"></div>
+			<div id="listInfos"></div>
+		</div>
+  
+	</div>
+</body>
+</html>
