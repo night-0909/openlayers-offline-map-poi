@@ -1,6 +1,6 @@
-# Offline map with OpenLayers and points of interest
+# Offline map with OpenLayers and points of interest with tooltip
 
-This repo shows an example of a completely offline Openstreetmaps map with points of interest loaded in a json file.<br />
+This repo shows an example of a completely offline Openstreetmaps map with points of interest loaded from a json file.<br />
 It's also possible to use online Openstreetmaps tiles by setting `tilesOrigin = "online";` before app.js loading.
 
 Points of interest (POI) are loaded from a json file given by user.<br />
